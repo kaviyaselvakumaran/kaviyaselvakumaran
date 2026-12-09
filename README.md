@@ -1,142 +1,123 @@
-# KAVIYA S. | Developer Portfolio
+# 👋 Hi, I'm Kaviya S.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090909,50:1C1C1C,100:3A1010&height=220&section=header&text=KAVIYA%20S.&fontSize=65&fontColor=FFFFFF&fontAlignY=40&desc=CREATE.%20CODE.%20INNOVATE.&descSize=18&descColor=FF4545&descAlignY=65" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:292929,100:8B0000&height=200&section=header&text=KAVIYA%20S.&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=CREATE%20%7C%20CODE%20%7C%20INNOVATE&descAlignY=60&descSize=17" width="100%" />
 
-### ELECTRONICS & COMMUNICATION ENGINEERING STUDENT
+### 🎬 Creative Mind | 💻 Aspiring Developer | 🎓 ECE Student
 
-**Technology Enthusiast | Aspiring Developer | Creative Thinker**
+*Turning creativity into ideas and ideas into technology.*
 
-*Where creativity meets technology.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-FFFFFF?style=flat-square&logo=github&logoColor=black)](https://github.com/YOUR-GITHUB-USERNAME)
-[![Email](https://img.shields.io/badge/EMAIL-FF4545?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1000&color=E85D5D&center=true&vCenter=true&width=600&lines=Exploring+Software+Development;Learning+Web+Technologies;Building+IoT+%26+AI+Solutions;Creativity+Beyond+the+Code" />
 
 </div>
 
 ---
 
-## 01 / PROFILE
+<div align="center">
 
-I'm Kaviya S., an Electronics and Communication Engineering student at **Bannari Amman Institute of Technology**.
+### ✨ A Little About Me
 
-I enjoy exploring the intersection of technology and creativity, with interests in software development, web technologies, IoT, and Artificial Intelligence.
+🎓 Pursuing B.E. Electronics and Communication Engineering at **Bannari Amman Institute of Technology**.
 
-- 🎓 B.E. Electronics and Communication Engineering (2024–2028)
-- 💻 Interested in programming and application development.
-- 🌐 Exploring web technologies and database integration.
-- 🤖 Interested in AI-powered and IoT-based solutions.
-- 🎬 Passionate about creative visual presentation and video editing.
-- 🤝 Strong interest in communication, teamwork, and collaboration.
+💻 Interested in software development and web technologies.
+
+🤖 Exploring Artificial Intelligence and IoT-based solutions.
+
+🎬 Passionate about video editing, creativity, and visual storytelling.
+
+💡 I enjoy learning new technologies and turning ideas into practical projects.
+
+🤝 Believe in teamwork, communication, and continuous improvement.
+
+</div>
 
 ---
 
-## 02 / TECHNICAL ARSENAL
-
 <div align="center">
 
-**PROGRAMMING**
+### 🛠️ Languages & Tools I Work With
+
+**Programming Languages**
 
 <img src="https://skillicons.dev/icons?i=c,cpp,js&theme=dark" />
 
-**WEB TECHNOLOGIES**
+**Web Technologies**
 
 <img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
 
-**DATABASE & BACKEND**
+**Database & Platforms**
 
 <img src="https://skillicons.dev/icons?i=supabase&theme=dark" />
 
-**DEVELOPER TOOLS**
+**Developer Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
-
-</div>
-
-| Category | Skills |
-|---|---|
-| Programming | C, C++, JavaScript |
-| Web | HTML, CSS |
-| Database | SQL, Supabase |
-| Tools | GitHub, VS Code |
-| Creative | Video Editing |
-
----
-
-## 03 / SELECTED PROJECTS
-
-### 01. UEE — Unified Ease Erase
-
-`IT PROJECT` `PROJECT PRESENTATION`
-
-- Developed an IT project for Innvorse '25 at GCT College.
-- Presented the project in the Project Presentation event.
-- Achieved First Prize in the competition.
-
-### 02. AI-BASED SMART IRRIGATION
-
-`MINI PROJECT` `IoT` `ARTIFICIAL INTELLIGENCE`
-
-**Design and Implementation of an IoT-Based Smart Irrigation System with AI Crop Water Demand Prediction**
-
-- Exploring intelligent irrigation through IoT and AI.
-- Uses soil moisture, temperature, humidity, and rainfall as input parameters.
-- Focuses on predicting crop water requirements.
-- Aims to support efficient water usage and smart irrigation decisions.
-
----
-
-## 04 / ACHIEVEMENTS
-
-| Recognition | Achievement |
-|---|---|
-| Innvorse '25 – GCT College | First Prize – Project Presentation |
-| Thiran '26 – Sri Eshwar College | First Prize – Nexus (Chemistry) |
-| BIT IECC | Concept Master – ErrorFixQ |
-
----
-
-## 05 / GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=dark&hide_border=true&title_color=FF4545&icon_color=FF4545" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=dark&hide_border=true&title_color=FF4545" />
-
-<br/>
-
-<img width="65%" src="https://streak-stats.demolab.com?user=YOUR-GITHUB-USERNAME&theme=dark&hide_border=true&ring=FF4545&fire=FF4545&currStreakLabel=FF4545" />
+<img src="https://skillicons.dev/icons?i=github,vscode,git&theme=dark" />
 
 </div>
 
 ---
 
-## 06 / CURRENT FOCUS
+<div align="center">
 
-- Improving programming and problem-solving skills.
-- Practising web development.
-- Exploring AI and IoT applications.
-- Learning database technologies.
-- Building practical projects and expanding technical knowledge.
+### 🚀 Featured Projects
 
----
+</div>
 
-## 07 / BEYOND THE SCREEN
+**01 | UEE – Unified Ease Erase**
 
-**CREATIVITY. COMMUNICATION. COLLABORATION.**
+- IT project developed for Innvorse '25 at GCT College.
+- Presented in the Project Presentation event.
+- First Prize Winner.
 
-I believe technology is not just about writing code. It's also about presenting ideas, understanding problems, communicating effectively, and creating meaningful experiences.
+**02 | AI-Based Smart Irrigation System**
+
+- IoT-based smart irrigation with AI crop water demand prediction.
+- Focuses on soil moisture, temperature, humidity, and rainfall.
+- Aims to support intelligent irrigation and efficient water management.
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3A1010,50:1C1C1C,100:090909&height=120&section=footer&text=THANKS%20FOR%20VISITING&fontSize=25&fontColor=FFFFFF&fontAlignY=45&desc=Keep%20creating.%20Keep%20building.&descColor=FF4545&descAlignY=72" width="100%" />
+### 🏆 Achievements
 
-**KAVIYA S.**
+| Event | Recognition |
+|:---|:---|
+| Innvorse '25 – GCT College | 🥇 First Prize – Project Presentation |
+| Thiran '26 – Sri Eshwar College | 🥇 First Prize – Nexus (Chemistry) |
+| BIT IECC | 🏅 Concept Master – ErrorFixQ |
 
-*Every great creation starts with an idea.*
+</div>
+
+---
+
+<div align="center">
+
+### 📊 GitHub Overview
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark&hide_border=true&title_color=E85D5D&icon_color=E85D5D" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark&hide_border=true&title_color=E85D5D" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 🌱 Always Exploring
+
+**LEARN → CREATE → EXPERIMENT → IMPROVE**
+
+Interested in technology, creativity, meaningful projects, and new opportunities.
+
+### 🤝 Let's Connect!
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:292929,100:8B0000&height=100&section=footer" width="100%" />
+
+*“Creativity gives ideas a vision. Technology brings them to life.”* ❤️
 
 </div>
