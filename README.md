@@ -1,4 +1,8 @@
- 
+ <p align="center">
+  <img src="kaviya_minecraft_editor.gif"
+       width="380"
+       alt="Kaviya's mini Minecraft editor girl">
+</p>
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E7CC3,50:DAA5B8,100:FF9A8B&height=220&section=header&text=Hey%20There!%20I'm%20Kaviya%20👋&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
