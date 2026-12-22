@@ -1,50 +1,129 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B39DDB,100:FF8A80&height=180&section=header&text=Hi,%20I'm%20Kaviya&fontSize=44&fontColor=ffffff&animation=fadeIn" width="100%" alt="Hi, I'm Kaviya">
-</p>
+ 
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=FF4545&center=true&vCenter=true&width=600&lines=Create+with+Passion.;Code+with+Purpose.;Edit+with+Creativity.;Keep+Learning.+Keep+Growing." alt="Create, code, edit, keep learning">
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E7CC3,50:DAA5B8,100:FF9A8B&height=220&section=header&text=Hey%20There!%20I'm%20Kaviya%20👋&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-<table align="center">
-  <tr>
-    <td align="center"><img src="banner.png" width="360" alt="Girl coding at her desk"></td>
-    <td align="center"><img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="360" alt="Coding animation"></td>
-  </tr>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=DDA0DD&center=true&vCenter=true&width=650&lines=Electronics+%26+Communication+Engineering+Student;Aspiring+Software+Developer;Exploring+AI+%26+IoT;Turning+Ideas+Into+Reality;Code.+Create.+Innovate.+Repeat." />
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=kaviyaselvakumaran&label=PROFILE+VIEWS&color=ba8bc7&style=for-the-badge" />
+
+</div>
+
+---
+
+## 🌷 About Me
+
+<img align="right" width="290" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+Hey! I'm **Kaviya**, an ECE student who loves exploring technology, building projects and bringing creative ideas to life.
+
+- 🎓 B.E. Electronics and Communication Engineering
+- 💻 Interested in Software Development
+- 🤖 Exploring Artificial Intelligence
+- 🌱 Learning Python and improving problem-solving
+- 🔌 Interested in IoT-based innovations
+- 🎬 Creative side: Video Editing & Design
+- ✨ Believe in learning by building.
+
+**My mindset:** Dream → Design → Develop → Deliver.
+
+<br clear="right"/>
+
+## ⚡ Tech Stack & Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=c,python,mysql,git,github,vscode&theme=light&perline=6"/>
+
+</div>
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🌱 AI Smart Irrigation
+
+An IoT-based smart irrigation solution that uses AI to predict crop water requirements.
+
+**Tech:** Python · IoT · ESP32 · AI/ML
+
+</td>
+<td width="50%">
+
+### 🛡️ Unified Ease Erase
+
+A secure data sanitization project designed to simplify data erasure on Linux and Android ADB.
+
+**Tech:** Python · Linux · ADB
+
+</td>
+</tr>
 </table>
 
-### 👩‍💻 `whoami`
+## 🏆 Achievements & Highlights
 
-```javascript
-const kaviya = {
-  study: "Electronics and Communication Engineering @ BIT",
-  interests: ["Software Development", "Web Technologies"],
-  exploring: ["Artificial Intelligence", "IoT"],
-  creativeSide: ["Video Editing", "Creative Design"],
-  mindset: "Learn → Experiment → Improve 🌱",
-  goal: "Building ideas into meaningful solutions 💡"
-};
-```
+| 🏅 Recognition | 🎯 Event |
+|---|---|
+| 🥇 First Prize | Project Presentation – Innvorse '25 |
+| 🥇 First Prize | Nexus (Chemistry) – Thiran '26 |
+| 🏅 Concept Master | ErrorFixQ – BIT IECC |
 
-<h3 align="center">🛠️ My Toolbox</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,js,html,css,mysql,supabase,git,github,vscode&perline=5" alt="C, C++, JavaScript, HTML, CSS, SQL, Supabase, Git, GitHub, VS Code">
-</p>
+## 📊 GitHub Dashboard
 
-<h3 align="center">🚀 Project Quests</h3>
+<div align="center">
 
-| 🌱 AI-Based Smart Irrigation System | 💻 UEE – Unified Ease Erase |
-|:---:|:---:|
-| IoT-based irrigation with AI crop water demand prediction | IT project presented at Innvorse '25, GCT College |
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=kaviyaselvakumaran&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&include_all_commits=true"/>
 
-<h3 align="center">🏆 Trophy Shelf</h3>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaviyaselvakumaran&layout=compact&theme=tokyonight&hide_border=true&border_radius=12"/>
 
-| Award | Event |
-|:---:|:---|
-| 🥇 First Prize | Project Presentation, Innvorse '25 |
-| 🥇 First Prize | Nexus (Chemistry), Thiran '26 |
-| 🏅 Concept Master | ErrorFixQ, BIT IECC |
+<br/>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8A80,100:B39DDB&height=120&section=footer" width="100%" alt="">
-</p>
+<img width="70%" src="https://streak-stats.demolab.com?user=kaviyaselvakumaran&theme=tokyonight&hide_border=true&border_radius=12"/>
+
+</div>
+
+## 🌌 My Contribution Universe
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kaviyaselvakumaran&theme=tokyo-night&hide_border=true&area=true"/>
+
+</div>
+
+## 🎨 Beyond the Code
+
+<div align="center">
+
+<img src="https://media.giphy.com/media/juua9i2c2fA0AIp2iq/giphy.gif" width="180"/>
+
+*I love mixing logic with creativity.*
+
+**Code is my logic. Creativity is my expression.**
+
+</div>
+
+---
+
+<div align="center">
+
+### 💌 Let's Connect & Create Something Amazing!
+
+<a href="https://github.com/kaviyaselvakumaran">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/kaviya-s-a5705a42b/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**Thanks for visiting my little corner of GitHub! 💜**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9A8B,50:DAA5B8,100:8E7CC3&height=130&section=footer"/>
+
+</div>
